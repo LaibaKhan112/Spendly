@@ -198,6 +198,74 @@
     border-radius: 999px;
 }
 
+/* Modal */
+
+.lp-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.lp-modal.is-open { display: flex; }
+
+.lp-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.lp-modal-box {
+    position: relative;
+    z-index: 1;
+    background: #000;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    width: 100%;
+    max-width: 820px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.4);
+}
+
+.lp-modal-close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 2;
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 34px;
+    height: 34px;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+
+.lp-modal-close:hover { background: rgba(0, 0, 0, 0.8); }
+
+.lp-modal-video {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    width: 100%;
+}
+
+.lp-modal-video iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
 /* Responsive */
 
 @media (max-width: 600px) {
